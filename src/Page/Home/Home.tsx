@@ -1,0 +1,73 @@
+
+import styles from './Home.module.css'
+import Button from '../../Components/Button/Button'
+import plant from '../../assets/homebg.png'
+import building from '../../assets/project1.jpg'
+
+const Home = () => {
+  return (
+    <div className={styles.container}>
+        <header className={styles.hero}>
+            <div className={styles.left_content}>
+                <h1 className={`${styles.title} line`}>Arquitetura que <span className={styles.title_destaque}>transforma espaços em experiencias.</span></h1>
+
+                <p className={`${styles.subtitle} line`}>Projetamos e construímos residências que unem <b>sofisticação</b>, <b>funcionalidade</b> e <b>atenção</b> a cada detalhe.</p>
+
+                <div className={styles.button_container}>
+                    <Button type='link' link='#projetos' text='Nossos Projetos' variant='primary' />
+                    <Button type='link' link='/contatos' text='Contatos' variant='secondary' />
+                </div>
+            </div>
+
+            <img src={plant} alt="Planta de casa moderna" />
+        </header>
+
+        <section className={styles.about}>
+            <div>
+                <span className='name'>Jasluc</span>
+                <h2 className='section_title'>Arquitetura pensada para transformar a maneira de viver.</h2>
+            </div>
+            <div>
+                <p className={styles.content}>Acreditamos que cada espaço deve refletir a personalidade e o estilo de vida de quem o habita. Por isso, desenvolvemos projetos que vão além da estética, unindo sofisticação, funcionalidade e atenção aos mínimos detalhes. Da concepção à execução, buscamos transformar ideias em ambientes únicos, onde cada escolha tem um propósito e cada detalhe faz a diferença.</p>
+                <Button type='link' link='#projetos' text='Conheça nossos Projetos' variant='primary' />
+            </div>
+        </section>
+
+        <section id='projetos' className={styles.projects}>
+            <div>
+                <span className='name'>Projetos</span>
+                <h2 className='section_title'>Conheça nossos Projetos mais recentes</h2>
+            </div>
+
+            <div className={styles.project_card}>
+                <div className={styles.image}>
+                    <img src={building} alt="Projeto 3d do predio" />
+                </div>
+                <div className={styles.card_content}>
+                    <div className={styles.title_card}>
+                        <h3 className={styles.project_title}>Residencial Parque Novo</h3>
+                        <p className={styles.project_detail}>Residencial de alto padrão - São Lourenço</p>
+                    </div>
+
+                    <p className={styles.description}>O Residencial Parque Novo combina arquitetura contemporânea, conforto e exclusividade em um empreendimento pensado para proporcionar uma experiência única de morar. Com ambientes cuidadosamente planejados e acabamentos sofisticados, oferece o equilíbrio ideal entre elegância, funcionalidade e qualidade de vida.</p>
+
+                    <div className={styles.project_item}>
+                        <div className={styles.item_box}>
+                            <p className={styles.item_title}>Tipologia</p>
+                            <p className={styles.item_value}>1, 2 e 3 Suítes</p>
+                        </div>
+                        <div className={styles.item_box}>
+                            <p className={styles.item_title}>Localização</p>
+                            <p className={styles.item_value}>Centro</p>
+                        </div>
+                    </div>
+
+                    <Button type='link' link='#projetos' text='Conhecer o Projetos' variant='primary' />
+                </div>
+            </div>
+        </section>
+    </div>
+  )
+}
+
+export default Home

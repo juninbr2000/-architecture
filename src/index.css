@@ -1,0 +1,32 @@
+:root{
+  --background-main-color: #DBDBDB;
+  --dark-text: #0f0f0f;
+  --details-medium-gray: #909090;
+  --details-dark-gray: #464646;
+  --font-destaque: georgia, serif;
+}
+
+.name{
+    color: var(--details-medium-gray);
+    letter-spacing: 120%;
+    font-size: 1em;
+    font-weight: 300;
+    text-transform: uppercase;
+}
+
+.section_title{
+  font-size: 2.25em;
+  margin-top: .75em;
+  font-family: var(--font-destaque);
+}
+
+.line::after{
+    content: '';
+    width: 80px;
+    height: 0;
+    display: block;
+    border: 1px solid var(--details-medium-gray);
+    position: absolute;
+    left: -40px;
+    top: 0;
+}
