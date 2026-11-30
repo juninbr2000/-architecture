@@ -66,6 +66,31 @@ const Home = () => {
                 </div>
             </div>
         </section>
+
+        <section className={styles.section_plan}>
+            <h2 className="section_title">Cuidamos de cada detalhe do seu projeto</h2>
+            <div>
+                <div className='line'>
+                    <h3 className={styles.plan_title}>01 - Projeto</h3>
+                    <p className={styles.description}>Montamos o projeto de acordo com a sua necessidades e preferencias, deixando tudo do seu jeito</p>
+                </div>
+                <div className='line'>
+                    <h3 className={styles.plan_title}>02 - Obras</h3>
+                    <p className={styles.description}>Acompanhamos de perto cada etapa de construção do seu novo lar, mantendo tudo de acordo e te livrando de dor de cabeça</p>
+                </div>
+                <div className='line'>
+                    <h3 className={styles.plan_title}>03 - Entrega</h3>
+                    <p className={styles.description}>Desde o projeto ate a entrega do seu novo lar, cuidando de tudo para te dar a melhor experiencia</p>
+                </div>
+            </div>
+        </section>
+
+        <section className={styles.cta}>
+            <h2 className='section_title'>Seu próximo projeto começa com uma ideia.</h2>
+            <p className={styles.description}>Vamos transformar suas ideias em espaços que unem arquitetura, personalidade e propósito. Entre em contato e descubra o que podemos construir juntos.</p>
+            <Button type='link' link='#projetos' text='Conhecer o Projetos' variant='primary' />
+        </section>
+
     </div>
   )
 }

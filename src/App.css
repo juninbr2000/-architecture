@@ -8,18 +8,7 @@
 body{
   background-color: var(--background-main-color); 
   color: var(--dark-text);
-  position: relative;
-}
 
-body::after{
-  content: '';
-  height: 90%;
-  width: 0px;
-  display: block;
-  border: 1px solid var(--details-medium-gray);
-  position: absolute;
-  left: 10px;
-  top: 130px;
 }
 
 .button{

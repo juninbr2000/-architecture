@@ -19,7 +19,9 @@
   margin-top: .75em;
   font-family: var(--font-destaque);
 }
-
+.line{
+  position: relative;
+}
 .line::after{
     content: '';
     width: 80px;
@@ -29,4 +31,23 @@
     position: absolute;
     left: -40px;
     top: 0;
+}
+
+@media screen and (min-width: 1048px) {
+ .section_title{
+  font-size: 3em;
+ }  
+ .line::after{
+  width: 250px;
+  left: -120px;
+ } 
+}
+
+@media screen and (min-width: 1480px) {
+  .section_title{
+    font-size: 4em;
+  }
+  .name{
+    font-size: 1em;
+  }
 }
