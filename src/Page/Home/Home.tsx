@@ -88,7 +88,7 @@ const Home = () => {
         <section className={styles.cta}>
             <h2 className='section_title'>Seu próximo projeto começa com uma ideia.</h2>
             <p className={styles.description}>Vamos transformar suas ideias em espaços que unem arquitetura, personalidade e propósito. Entre em contato e descubra o que podemos construir juntos.</p>
-            <Button type='link' link='#projetos' text='Conhecer o Projetos' variant='primary' />
+            <Button type='link' link='/contatos' text='Entre em contato conosco' variant='primary' />
         </section>
 
     </div>

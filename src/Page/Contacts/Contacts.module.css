@@ -1,0 +1,219 @@
+.container{
+    padding-top: 50px;
+    position: relative;
+}
+.container::after{
+    content: '';
+    height: 95%;
+    width: 0px;
+    display: block;
+    border: 1px solid var(--details-medium-gray);
+    position: absolute;
+    left: 10px;
+    top: 50px;
+}
+
+.header{
+    padding: 20px 30px 120px;
+}
+
+.title{
+    font-size: 2.5em;
+    font-weight: 500;
+}
+.destaque{
+    font-family: var(--font-destaque);
+    font-weight: 600;
+}
+
+.description{
+    margin-top: 2.5em;
+    line-height: 1.75em;
+}
+
+.button_container{
+    margin-top: 3em;
+    display: flex;
+    gap: 1em;
+    flex-direction: column;
+    position: relative;
+}
+
+.button_container::after{
+    content: '';
+    width: 80%;
+    height: 0px;
+    display: block;
+    position: absolute;
+    bottom: -60px;
+    left: -30px;
+    border-bottom: 2px dashed var(--details-medium-gray);
+}
+
+.contacts{
+    padding: 20px 30px;
+}
+
+.address{
+    font-size: 1.5em;
+    font-family: var(--font-destaque);
+    margin-top: 1em;
+    margin-bottom: 1.75em;
+    & span{
+        font-size: .75em;
+        color: var(--details-dark-gray);
+    }
+}
+
+.phone_container{
+    margin-top: 1.5em;
+    margin-bottom: 1em;
+    font-size: 1.75em;
+    font-weight: 600;
+    display: flex;
+    flex-direction: column;
+}
+.phone_container a{
+    text-decoration: none;
+    color: var(--details-dark-gray);
+    padding: 5px 25px;
+}
+
+.form{
+    padding: 60px 30px;
+}
+.title_area{
+    & h2{
+        font-family: var(--font-destaque);
+        font-size: 2.25em;
+        margin-bottom: .75em;
+    }
+    & p{
+        color: var(--details-dark-gray);
+        letter-spacing: 1px;
+        line-height: 1.5em;
+        margin-bottom: 1em;
+    }
+}
+
+.label_input{
+    display: flex;
+    flex-direction: column;
+}
+.label_input label{
+    font-size: .75em;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-weight: 700;
+    margin-top: 1.5em;
+    margin-bottom: .5em;
+}
+
+.label_input input, .label_input textarea{
+    border: none;
+    background: none;
+    padding: 10px 15px;
+    border-bottom: 2px solid var(--dark-text);
+    font-size: 1em;
+}
+.label_input input:focus, .label_input textarea:focus{
+    outline: 1px solid var(--dark-text);
+    outline-offset: 2px;
+}
+.label_input textarea{
+    margin-bottom: 1.5em;
+    resize: none;
+    height: 5em;
+}
+
+
+@media screen and (min-width: 770px) {
+    .header{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 1em;
+    }
+
+    .left_content{
+        width: 100%;
+    }
+
+    .button_container::after{
+        left: calc(-160% + -30px);
+        width: 200%;
+    }
+    .phone_section > a{
+        float: left;
+    }
+}
+
+
+@media screen and (min-width: 895px){
+    .title{
+        font-size: 3.75em;
+    }
+    .button_container{
+        flex-direction: row;
+    }
+    .phone_container{
+        flex-direction: row;
+        font-size: 1.5em;
+    }
+    .shared{
+        display: flex;
+        align-items: center;
+        gap: 2em;
+    }
+    .shared .label_input{
+        width: 100%;
+    }
+}
+
+@media screen and (min-width: 1024px) {
+    .container{
+        max-width: 1480px;
+        margin: auto;
+    }
+    .container::after{
+        left: 80px;
+    }
+    .header{
+        padding: 120px;
+    }
+    .button_container::after{
+        bottom: -120px;
+    }
+
+    .contacts{
+        padding: 100px 120px;
+        display: flex;
+        align-items: top;
+        justify-content: space-between;
+        gap: 2em;
+    }
+    .phone_container{
+        flex-direction: row;
+        font-size: 1.5em;
+    }
+    .phone_container a:first-child{
+        border-right: 2px solid var(--details-dark-gray);
+    }
+    .phone_section > a{
+        float: right;
+    }
+
+    .form{
+        padding: 100px 120px;
+    }
+    .title_area h2{
+        font-size: 3.5em;
+    }
+    .label_input label{
+        margin-top: 2.5em;
+    }
+    .form > button {
+        float: right;
+        width: 200px;
+    }
+}

@@ -4,7 +4,7 @@ const Footer = () => {
   return (
     <footer>
         <div>
-            footer
+            <h3>Jason Durval</h3>
         </div>
     </footer>
   )

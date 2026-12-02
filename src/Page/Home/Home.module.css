@@ -56,6 +56,7 @@
     position: absolute;
     left: -30px;
     top: 0;
+    z-index: -1;
 }
 
 .hero img{
@@ -212,7 +213,7 @@
     justify-content: center;
     flex-direction: column;
 }
-.cta button{
+.cta a{
     margin-top: 3.5em;
 }
 
@@ -271,6 +272,9 @@
     }
     .about > div{
         width: 50%;
+    }
+    .about > div > a{
+        width: 200px;
     }
 
     .project_card{
@@ -351,6 +355,9 @@
     .about{
         padding: 120px;
     }
+    .about> div > a {
+        width: 250px;
+    }
     .content{
         font-size: 1.25em;
         line-height: 1.75em;
@@ -371,9 +378,13 @@
     }
     .description{
         font-size: 1.5em;
+    }.image::before{
+        height: 100%;
+        left: -10px;
     }
     .image::after{
         content: '-----------------------------';
+        height: 99.5%;
         width: 250px;
         left: -90px;
         border-left: 2px solid var(--details-medium-gray);
@@ -383,8 +394,16 @@
         padding: 20px 120px;
         gap: 2.5em;
     }
+    .section_plan :global(.line::after){
+        left: 0;
+        width: 100%;
+    }
     .plan_title{
         margin-top: 1.5em;
         font-size: 2em;
+    }
+    .cta{
+        padding: 20px 250px;
+        height: 100vh;
     }
 }
