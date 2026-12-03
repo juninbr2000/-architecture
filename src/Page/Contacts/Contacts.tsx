@@ -1,8 +1,8 @@
-import React from 'react'
 import styles from './Contacts.module.css'
 import Button from '../../Components/Button/Button'
 
 const Contacts = () => {
+    
   return (
     <div className={styles.container}>
         <header className={`${styles.header} line`}>
@@ -63,7 +63,7 @@ const Contacts = () => {
             </div>
             <div className={styles.label_input}>
                 <label htmlFor="description">Detalhes do projeto </label>
-                <textarea name='description' placeholder='descreva brevemente o programa de necessidades (numero de suites, areas socias, prazos e etc...)' />
+                <textarea name='description' placeholder='Descreva brevemente o programa de necessidades (numero de suites, areas socias, prazos e etc...)' />
             </div>
             <Button type='submit' text='Enviar' variant='primary' />
         </form>
