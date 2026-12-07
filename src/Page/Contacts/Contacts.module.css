@@ -108,6 +108,11 @@
     margin-top: 1.5em;
     margin-bottom: .5em;
 }
+.label_input .limiter{
+    align-self: end;
+    margin-top: -1em;
+    margin-bottom: 2em;
+}
 
 .label_input input, .label_input textarea{
     border: none;
@@ -124,6 +129,15 @@
     margin-bottom: 1.5em;
     resize: none;
     height: 5em;
+}
+.error{
+    color: red;
+    font-weight: 600;
+}
+
+.success{
+    color: green;
+    font-weight: 600;
 }
 
 
