@@ -18,6 +18,10 @@ body{
   border-radius: 25px;
   font-weight: 700;
   text-align: center;
+  cursor: pointer
+}
+.button:disabled{
+  cursor: default;
 }
 
 .primary{
@@ -32,11 +36,21 @@ body{
     transform .3s ease,
     border-color .3s ease;
 }
+.primary:disabled{
+  background: var(--details-dark-gray);
+  border-color: var(--details-dark-gray);
+}
 .primary:hover{
   background-size: 10000%;
   color: var(--dark-text);
   border-color: var(--dark-text);
   transform: scale(1.05);
+}
+.primary:hover:disabled{
+  transform: scale(1);
+  color: var(--background-main-color);
+  background: var(--details-medium-gray);
+  border-color: var(--details-medium-gray);
 }
 .secondary {
   background: radial-gradient(
