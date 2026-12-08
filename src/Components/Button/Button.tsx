@@ -1,4 +1,3 @@
-import React from 'react'
 
 interface ButtonProps {
     text: string;
@@ -17,7 +16,7 @@ const Button = ({text, type = 'button', variant, onClick, link, disabled, newTab
     )
   } else {
     return (
-        <button type={type} className={`button ${variant}`} disabled={disabled} onClick={() => onclick}> {text}</button>
+        <button type={type} className={`button ${variant}`} disabled={disabled} onClick={() => onClick}> {text}</button>
     )
   }
 }

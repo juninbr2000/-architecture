@@ -117,12 +117,13 @@
 
     .credit{
         width: 100%;
+        margin-bottom: 0;
     }
 }
 
 @media screen and (min-width: 975px) {
     .container{
-        padding: 80px 100px;
+        padding: 80px 100px 50px;
     }
     .navigation_container{
         flex-direction: row;
