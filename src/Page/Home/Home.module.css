@@ -27,7 +27,7 @@
 
 .title_destaque{
     font-family: var(--font-destaque);
-    font-weight: 700;
+    font-weight: 400;
 }
 
 .subtitle{
@@ -226,7 +226,7 @@
     .hero{
         padding: 10px 50px;
         & img{
-            bottom: -95%;
+            bottom: -100%;
         }
     }
 
