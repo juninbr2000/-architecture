@@ -3,7 +3,7 @@ interface ButtonProps {
     text: string;
     type?: 'button' | 'submit' | 'link'
     variant: 'primary' | 'secondary'
-    onClick?: () => void;
+    onClick?: ( ) => void;
     link?: string;
     disabled?: boolean;
     newTab?: boolean
@@ -16,7 +16,7 @@ const Button = ({text, type = 'button', variant, onClick, link, disabled, newTab
     )
   } else {
     return (
-        <button type={type} className={`button ${variant}`} disabled={disabled} onClick={() => onClick}> {text}</button>
+        <button type={type} className={`button ${variant}`} disabled={disabled} onClick={() => onClick?.()}> {text}</button>
     )
   }
 }
