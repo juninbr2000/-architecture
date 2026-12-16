@@ -20,10 +20,10 @@ const Contacts = () => {
 
         if(!phone || phone.trim().length < 14) {
             setStatus('error')
-            setError("Campos com '*' são obrigatorios! ")
+            setError("O telefone inserido é inválido! ")
             return
         }
-        if(!name || !name.trim() || name.length < 3){
+        if(!name || !name.trim() || name.length < 3 || name.trim().length > 200){
             setError('Preencha com um nome válido!')
             setStatus('error')
             return

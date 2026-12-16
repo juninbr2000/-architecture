@@ -26,9 +26,9 @@ const Footer = () => {
       <div className={styles.navigation_container}>
         <div className={styles.navigation}>
           <h4>Navegação</h4>
-          <a href="#">Início</a>
-          <a href="#">Sobre</a>
-          <a href="#projetos">Projetos</a>
+          <a href="/">Início</a>
+          <a href="/#about">Sobre</a>
+          <a href="/#projetos">Projetos</a>
           <a href="/contatos">Contatos</a>
         </div>
         <div className={styles.navigation}>
