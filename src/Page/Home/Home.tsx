@@ -5,10 +5,10 @@ import plant from '../../assets/homebg.png'
 import building from '../../assets/project1.jpg'
 import { useRef } from 'react'
 import { useGSAP } from '@gsap/react'
-import { SplitText } from 'gsap/all'
+import { ScrollTrigger, SplitText } from 'gsap/all'
 import gsap from 'gsap'
 
-gsap.registerPlugin(SplitText)
+gsap.registerPlugin(SplitText, ScrollTrigger)
 
 const Home = () => {
 
@@ -16,6 +16,11 @@ const Home = () => {
     const titleRef = useRef(null)
     const subtitleRef = useRef(null)
     const buttonsRef = useRef<HTMLDivElement>(null)
+
+    const aboutRef = useRef(null)
+    const aboutTitleRef = useRef(null)
+    const textRef = useRef(null)
+    const aboutButtonRef = useRef(null)
 
     useGSAP(() => {
         if (!titleRef.current || !subtitleRef.current || !buttonsRef.current) {
@@ -68,6 +73,54 @@ const Home = () => {
         }
     }, { scope: headerRef })
 
+    useGSAP(() => {
+        if(!aboutTitleRef.current || !textRef.current || !aboutButtonRef.current){
+            return
+        }
+
+        const titleSplit = SplitText.create(aboutTitleRef.current, {
+            type: 'lines', 
+            mask: 'lines', 
+            autoSplit: true, 
+            onSplit: (instace) => {
+                return gsap.from(instace.lines, {
+                    yPercent: 110,
+                    stagger: 0.1,
+                    scrollTrigger: {
+                        trigger: aboutTitleRef.current,
+                        scrub: 1.0,
+                        start: "clamp(20% 90%)",
+                        end: "clamp(50% 75%)",
+                    }
+                })
+            },
+        })
+
+        const textSplit = SplitText.create(textRef.current, {
+            type: 'lines',
+            mask: 'lines',
+            autoSplit: true,
+            onSplit: (text) => {
+                return gsap.from(text.lines, {
+                    yPercent: 100,
+                    stagger: 0.12,
+                    scrollTrigger: {
+                        trigger: textRef.current,
+                        scrub: 0.9,
+                        start: "clamp(50% 70%)",
+                        end: "clamp(60% 45%)"
+                    }
+                })
+            },
+        })
+
+        return () => {
+            titleSplit.revert()
+            textSplit.revert()
+        }
+        
+    }, { scope: aboutRef })
+
     return (
         <div className={styles.container}>
             <header className={styles.hero} ref={headerRef}>
@@ -88,14 +141,16 @@ const Home = () => {
                 <img src={plant} alt="Planta de casa moderna" />
             </header>
 
-            <section className={styles.about} id='about' >
+            <section className={styles.about} id='about' ref={aboutRef}>
                 <div>
                     <span className='name'>Jasluc</span>
-                    <h2 className='section_title'>Arquitetura pensada para transformar a maneira de viver.</h2>
+                    <h2 className='section_title' ref={aboutTitleRef}>Arquitetura pensada para transformar a maneira de viver.</h2>
                 </div>
                 <div>
-                    <p className={styles.content}>Acreditamos que cada espaço deve refletir a personalidade e o estilo de vida de quem o habita. Por isso, desenvolvemos projetos que vão além da estética, unindo sofisticação, funcionalidade e atenção aos mínimos detalhes. Da concepção à execução, buscamos transformar ideias em ambientes únicos, onde cada escolha tem um propósito e cada detalhe faz a diferença.</p>
-                    <Button type='link' link='#projetos' text='Conheça nossos Projetos' variant='primary' />
+                    <p className={styles.content} ref={textRef}>Acreditamos que cada espaço deve refletir a personalidade e o estilo de vida de quem o habita. Por isso, desenvolvemos projetos que vão além da estética, unindo sofisticação, funcionalidade e atenção aos mínimos detalhes. Da concepção à execução, buscamos transformar ideias em ambientes únicos, onde cada escolha tem um propósito e cada detalhe faz a diferença.</p>
+                    <div ref={aboutButtonRef} >
+                        <Button type='link' link='#projetos' text='Conheça nossos Projetos' variant='primary'/>
+                    </div>
                 </div>
             </section>
 
